@@ -1,26 +1,77 @@
 # Perlustro
 
-A menu bar system monitor for macOS: CPU, GPU, memory, network, fans, battery and energy flow at a glance.
+English · [简体中文](README.zh-CN.md)
 
-macOS 顶栏系统监视器：CPU、GPU、内存、网络、风扇、电池与能量流，一眼看全。
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/menubar-dark.png">
+  <img alt="Perlustro in the menu bar: CPU and GPU load, fan speeds, memory, network speed and battery" src="docs/images/menubar-light.png" width="524">
+</picture>
 
-**Download / 下载：** [Latest release / 最新版本](https://github.com/CosmosRim/perlustro/releases/latest) · [perlustro.app](https://perlustro.app)
+Perlustro Pro is a system monitor for the macOS menu bar. It shows CPU and GPU load, fan speeds,
+memory, network speed and battery charge there. Click an item for a card with charts of the last
+ten minutes, where the power goes, and the processes using the most.
 
-This repository hosts Perlustro Pro's releases. Each release has the app as a zip, and a signature
-the app checks before installing an update.
+**[Download the latest version](https://github.com/CosmosRim/perlustro/releases/latest)** · macOS 14 or later, Apple silicon
 
-本仓库用于发布 Perlustro Pro。每个版本包含应用的 zip 安装包，以及应用内更新时用于校验的签名文件。
+## The card
 
-## Install / 安装
+<img alt="The card for battery and energy: power flowing from the adapter to the system, its history, and the battery" src="docs/images/card-en.png" width="350">
 
-1. Download the zip from the latest release, unzip it, and drag Perlustro Pro into Applications.
-   下载最新版本的 zip，解压后把 Perlustro Pro 拖进"应用程序"文件夹。
-2. If macOS says it can't verify the developer, open System Settings › Privacy & Security and click "Open Anyway".
-   如果提示"无法验证开发者"，打开 系统设置 › 隐私与安全性，点"仍要打开"。
-3. Needs macOS 14 or later on Apple silicon. 需要 macOS 14 或更高版本，Apple 芯片。
+Each menu bar item opens a card. The energy flow shows how many watts come in from the adapter or
+the battery and where they go: the chip, the display, connected devices and the rest. The battery
+card has its health, cycle count, the adapter's rating and the charge over the day.
 
-Pro is free for 7 days, then activated with an invitation code. Pro 首次打开起免费试用 7 天，之后使用邀请码激活。
+## Compact or detailed
 
-## Support / 支持
+<img alt="Clicking the energy flow card switches it between compact and detailed" src="docs/images/card-expand-en.gif" width="440">
+
+Click a card, or the arrow at its bottom, to switch it between compact and detailed. Detailed cards
+add a third column to the energy flow, a chart with a scale, and the processes using the most.
+The double arrow at the bottom expands or collapses all of them.
+
+## Arranging the menu bar
+
+<img alt="Network is dragged next to CPU and memory, and their two cards become one" src="docs/images/guide-arrange-en.gif" width="520">
+
+Hold ⌘ and drag an item to move it anywhere in the menu bar. Items placed right next to each other
+open one card together; leave a gap to keep their cards apart.
+
+<img alt="A card dragged from the bottom to the top of the menu bar card" src="docs/images/guide-reorder-en.gif" width="520">
+
+Drag a card up or down to change the order. The order can also be set on the Layout page.
+
+## The main window
+
+<img alt="The Energy & Battery page of the main window" src="docs/images/window-energy-en.png" width="700">
+
+Every metric has a page of its own, sized to the window, with a longer list of processes.
+
+<img alt="The Layout page: which items show in the menu bar, and the order of the cards" src="docs/images/window-layout-en.png" width="700">
+
+The Layout page picks which items show in the menu bar and the order of the cards. General has the
+language, appearance, refresh interval, updates and a short guide.
+
+## Install
+
+1. Download the zip from the [latest release](https://github.com/CosmosRim/perlustro/releases/latest),
+   unzip it and drag Perlustro Pro into Applications.
+2. The first time you open it, macOS may say it can't verify the developer. Open
+   System Settings › Privacy & Security, click "Open Anyway" near the bottom, and confirm.
+   It opens normally after that.
+
+Perlustro checks for new versions once a day and installs them when you click Install and Restart.
+Each update is signed, and the app installs only one whose signature checks out.
+
+## Trial and activation
+
+Pro is free for 7 days from the first launch. It is by invitation for now: enter your code under
+General › License › Activate…. A code activates up to 3 Macs, and a Mac can be deactivated to free
+its place.
+
+## Languages
+
+English, 简体中文, 繁體中文, 日本語, 한국어, Deutsch, Français, Español.
+
+## Support
 
 support@perlustro.app
