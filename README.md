@@ -3,8 +3,8 @@
 English · [简体中文](README.zh-CN.md)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/menubar-dark.png">
-  <img alt="Perlustro in the menu bar: CPU and GPU load, fan speeds, memory, network speed and battery" src="docs/images/menubar-light.png" width="600">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/media/menubar-dark.png">
+  <img alt="Perlustro in the menu bar: CPU and GPU load, fan speeds, memory, network speed and battery" src="docs/media/menubar-light.png" width="600">
 </picture>
 
 Perlustro Pro is a system monitor for the macOS menu bar. It shows CPU and GPU load, fan speeds,
@@ -15,7 +15,7 @@ ten minutes, where the power goes, and the processes using the most.
 
 ## The card
 
-<img alt="The card for battery and energy: power flowing from the adapter to the system, its history, and the battery" src="docs/images/card-en.png" width="440">
+<img alt="The card for battery and energy: power flowing from the adapter to the system, its history, and the battery" src="docs/media/card-en.png" width="460">
 
 Each menu bar item opens a card. The energy flow shows how many watts come in from the adapter or
 the battery and where they go: the chip, the display, connected devices and the rest. The battery
@@ -23,7 +23,7 @@ card has its health, cycle count, the adapter's rating and the charge over the d
 
 ## Compact or detailed
 
-<img alt="Clicking the energy flow card switches it between compact and detailed" src="docs/images/card-expand-en.gif" width="440">
+<img alt="Clicking the energy flow card switches it between compact and detailed" src="docs/media/card-expand-en.gif" width="460">
 
 Click a card, or the arrow at its bottom, to switch it between compact and detailed. Detailed cards
 add a third column to the energy flow, a chart with a scale, and the processes using the most.
@@ -31,22 +31,22 @@ The double arrow at the bottom expands or collapses all of them.
 
 ## Arranging the menu bar
 
-<img alt="Network is dragged next to CPU and memory, and their two cards become one" src="docs/images/guide-arrange-en.gif" width="520">
+<img alt="Network is dragged next to CPU and memory, and their two cards become one" src="docs/media/guide-arrange-en.gif" width="640">
 
 Hold ⌘ and drag an item to move it anywhere in the menu bar. Items placed right next to each other
 open one card together; leave a gap to keep their cards apart.
 
-<img alt="A card dragged from the bottom to the top of the menu bar card" src="docs/images/guide-reorder-en.gif" width="520">
+<img alt="A card dragged from the bottom to the top of the menu bar card" src="docs/media/guide-reorder-en.gif" width="640">
 
 Drag a card up or down to change the order. The order can also be set on the Layout page.
 
 ## The main window
 
-<img alt="The Energy & Battery page of the main window" src="docs/images/window-energy-en.png" width="700">
+<img alt="The Energy & Battery page of the main window" src="docs/media/window-energy-en.png" width="700">
 
 Every metric has a page of its own, sized to the window, with a longer list of processes.
 
-<img alt="The CPU page: frequency, temperature and load, ten minutes of usage, and the apps using the most" src="docs/images/window-cpu-en.png" width="700">
+<img alt="The CPU page: frequency, temperature and load, ten minutes of usage, and the apps using the most" src="docs/media/window-cpu-en.png" width="700">
 
 The CPU, GPU, memory and network pages list the apps using the most, with each app's own processes
 under it; any of them can be quit from there. The Layout page picks which items show in the menu bar
