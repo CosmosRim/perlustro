@@ -4,7 +4,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/menubar-dark.png">
-  <img alt="顶栏中的 Perlustro：CPU 与 GPU 占用、风扇转速、内存、网速和电池" src="docs/images/menubar-light.png" width="524">
+  <img alt="顶栏中的 Perlustro：CPU 与 GPU 占用、风扇转速、内存、网速和电池" src="docs/images/menubar-light.png" width="600">
 </picture>
 
 Perlustro Pro 是一个 macOS 顶栏系统监视器，在菜单栏显示 CPU 和 GPU 占用、风扇转速、内存、网速和电量。
@@ -14,7 +14,7 @@ Perlustro Pro 是一个 macOS 顶栏系统监视器，在菜单栏显示 CPU 和
 
 ## 卡片
 
-<img alt="电池与能耗卡片：电源到系统的功率流向、历史曲线和电池信息" src="docs/images/card-zh-Hans.png" width="350">
+<img alt="电池与能耗卡片：电源到系统的功率流向、历史曲线和电池信息" src="docs/images/card-zh-Hans.png" width="440">
 
 每个顶栏图标都会打开一张卡片。能量流显示从电源或电池进来多少瓦，又分给了芯片、屏幕、外接设备和其他部分。
 电池卡片显示健康度、循环次数、电源适配器功率，以及一天内的电量变化。
@@ -43,9 +43,10 @@ Perlustro Pro 是一个 macOS 顶栏系统监视器，在菜单栏显示 CPU 和
 
 每项指标都有自己的页面，会随窗口大小伸缩，进程列表也更长。
 
-<img alt="“布局”页：选择顶栏显示哪些图标，以及卡片的顺序" src="docs/images/window-layout-zh-Hans.png" width="700">
+<img alt="CPU 页：频率、温度和负载，近 10 分钟的占用曲线，以及占用最多的应用" src="docs/images/window-cpu-zh-Hans.png" width="700">
 
-"布局"页用来选择顶栏显示哪些图标，以及卡片的顺序。"通用"页里有语言、外观、刷新间隔、更新和使用说明。
+CPU、GPU、内存和网络页会列出占用最多的应用，每个应用下面可以展开它自己的进程，也可以直接在这里退出。
+"布局"页用来选择顶栏显示哪些图标和卡片的顺序，"通用"页里有语言、外观、刷新间隔和更新。
 
 ## 安装
 
