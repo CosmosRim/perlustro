@@ -1,6 +1,6 @@
 # Perlustro
 
-[English](README.md) · 简体中文
+[English](README.md) · 简体中文 · [Deutsch](README.de.md)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/media/menubar-dark.png">
