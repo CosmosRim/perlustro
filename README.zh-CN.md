@@ -68,7 +68,7 @@ CPU、GPU、内存和网络页会列出占用最多的应用，每个应用下�
 
 ## 安装
 
-1. 从[最新版本](https://github.com/CosmosRim/perlustro/releases/latest)下载 zip，解压后把 Perlustro Pro 拖进"应用程序"文件夹。
+1. 从[最新版本](https://github.com/CosmosRim/perlustro/releases/latest)下载磁盘映像（.dmg）并打开，在弹出的窗口中把 Perlustro Pro 拖到"应用程序"文件夹上。
 2. 第一次打开时，macOS 可能提示"无法验证开发者"。打开 系统设置 › 隐私与安全性，在页面下方点"仍要打开"，再确认一次。
    之后就能正常打开了。
 

@@ -72,8 +72,8 @@ and the order of the cards, and General has the language, appearance, refresh in
 
 ## Install
 
-1. Download the zip from the [latest release](https://github.com/CosmosRim/perlustro/releases/latest),
-   unzip it and drag Perlustro Pro into Applications.
+1. Download the disk image (.dmg) from the [latest release](https://github.com/CosmosRim/perlustro/releases/latest)
+   and open it. In its window, drag Perlustro Pro onto the Applications folder.
 2. The first time you open it, macOS may say it can't verify the developer. Open
    System Settings › Privacy & Security, click "Open Anyway" near the bottom, and confirm.
    It opens normally after that.

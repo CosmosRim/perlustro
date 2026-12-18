@@ -77,8 +77,8 @@ welche Symbole in der Menüleiste erscheinen und in welcher Reihenfolge die Kart
 
 ## Installieren
 
-1. Lade die ZIP-Datei der [neuesten Version](https://github.com/CosmosRim/perlustro/releases/latest),
-   entpacke sie und ziehe Perlustro Pro in den Ordner „Programme“.
+1. Lade das Image (.dmg) der [neuesten Version](https://github.com/CosmosRim/perlustro/releases/latest) und
+   öffne es. Ziehe Perlustro Pro in seinem Fenster auf den Ordner „Programme“.
 2. Beim ersten Öffnen meldet macOS eventuell, dass der Entwickler nicht überprüft werden kann. Öffne
    Systemeinstellungen › Datenschutz & Sicherheit, klicke unten auf „Trotzdem öffnen“ und bestätige.
    Danach öffnet sich die App ganz normal.
